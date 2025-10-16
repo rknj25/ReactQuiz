@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 640px;
+    margin: auto;
+    margin-top: 150px;
+    background-color: white;
+    color: blue;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 15px;
+    padding: 40px 50px;
+}
+.container hr{
+    height: 2px;
+    border: none;
+    background-color: blue;
+}
+.container h2{
+    font-size: 22px;
+
+}
+.container ul li{
+    display: flex;
+    align-items: center;
+    height: 70px;
+    border: 1px solid black;
+    padding-left: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.container button{
+    margin: auto;
+    width: 250px;
+    height: 60px;
+    background-color: red;
+    color: white;
+    font-size: 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.index{
+    margin: auto;
+    font-size: 18px;
+
+}
+.correct{
+    background-color: blue;
+    color: white;
+}
+.wrong{
+    background-color: red;
+        color: white;
+}
